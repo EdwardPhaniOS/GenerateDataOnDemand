@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
+		35185F852FA1B645005E0E68 /* FoundationModels.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FoundationModels.framework; path = System/Library/Frameworks/FoundationModels.framework; sourceTree = SDKROOT; };
 		355397522FA0CD71003379F0 /* GenerateDataOnDemand.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GenerateDataOnDemand.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -29,10 +30,19 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		35185F842FA1B645005E0E68 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				35185F852FA1B645005E0E68 /* FoundationModels.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		355397492FA0CD71003379F0 = {
 			isa = PBXGroup;
 			children = (
 				355397542FA0CD71003379F0 /* GenerateDataOnDemand */,
+				35185F842FA1B645005E0E68 /* Frameworks */,
 				355397532FA0CD71003379F0 /* Products */,
 			);
 			sourceTree = "<group>";
